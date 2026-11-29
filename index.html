@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackjack</title>
+<style>
+body { font: 1rem system-ui, sans-serif; background: #102b27; color: #fff; margin: 0; }
+main { max-width: 44rem; margin: auto; padding: 2rem 1rem; }
+section { border: 1px solid #609584; border-radius: .6rem; padding: 1rem; margin-bottom: 1rem; }
+ul { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; padding: 0; min-height: 3rem; }
+li { background: #fff; color: #18251e; border-radius: .35rem; padding: .7rem 1rem; font-weight: bold; }
+.roja { color: #a81632; }
+button { font: inherit; padding: .55rem .85rem; margin-right: .35rem; }
+button:disabled { opacity: .55; }
+</style>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<h1>Blackjack</h1>
+<section>
+<h2>Banca · <span id="puntos-banca">0</span> puntos</h2>
+<ul id="mano-banca" aria-label="Cartas de la banca"></ul>
+</section>
+<section>
+<h2><span id="nombre">Jugador</span> · <span id="puntos-jugador">0</span> puntos</h2>
+<ul id="mano-jugador" aria-label="Cartas del jugador"></ul>
+</section>
+<p id="estado" role="status"></p>
+<button id="pedir" disabled>Pedir carta</button>
+<button id="plantarse" disabled>Plantarse</button>
+<button id="reiniciar" disabled>Nueva partida</button>
+</main>
+</body>
+</html>
